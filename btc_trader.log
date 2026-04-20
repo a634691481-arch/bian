@@ -1,0 +1,627 @@
+2026-04-20 11:11:07,191 [main] INFO: ==================================================
+2026-04-20 11:11:07,191 [main] INFO: BTC 自动交易系统启动
+2026-04-20 11:11:07,191 [main] INFO: ==================================================
+2026-04-20 11:11:08,311 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 11:11:08,312 [main] INFO: 当前价格: 74422.00
+2026-04-20 11:11:08,312 [adb_clicker] ERROR: ADB路径不存在: C:\Program Files\MuMu\emulator\nemu\vmonitor\bin\adb_server.exe，请检查config.py中的ADB_PATH
+2026-04-20 11:11:08,312 [adb_clicker] ERROR: ADB连接失败: 
+2026-04-20 11:11:08,313 [main] WARNING: ADB连接失败，将以【仅监控模式】运行（只看信号不下单）
+2026-04-20 11:11:08,313 [main] INFO: 启动实时K线监听...
+2026-04-20 11:11:08,314 [market_data] INFO: WebSocket 连接: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 11:11:09,427 [market_data] INFO: WebSocket 已连接
+2026-04-20 11:11:51,973 [signal] INFO: 价格=74419.37 | RSI=56.32 | MACD_H=2.99 | BOLL=[74346.03,74484.73] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:12:51,948 [signal] INFO: 价格=74475.44 | RSI=71.93 | MACD_H=7.86 | BOLL=[74344.36,74488.19] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 11:12:54,391 [main] INFO: ==================================================
+2026-04-20 11:12:54,391 [main] INFO: BTC 自动交易系统启动
+2026-04-20 11:12:54,391 [main] INFO: ==================================================
+2026-04-20 11:12:55,519 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 11:12:55,519 [main] INFO: 当前价格: 74475.45
+2026-04-20 11:12:55,520 [adb_clicker] ERROR: ADB路径不存在: C:\Program Files\MuMu\emulator\nemu\vmonitor\bin\adb_server.exe，请检查config.py中的ADB_PATH
+2026-04-20 11:12:55,520 [adb_clicker] ERROR: ADB连接失败: 
+2026-04-20 11:12:55,521 [main] WARNING: ADB连接失败，将以【仅监控模式】运行（只看信号不下单）
+2026-04-20 11:12:55,521 [main] INFO: 启动实时K线监听...
+2026-04-20 11:12:55,522 [market_data] INFO: WebSocket 连接: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 11:12:56,641 [market_data] INFO: WebSocket 已连接
+2026-04-20 11:13:51,944 [signal] INFO: 价格=74466.92 | RSI=67.69 | MACD_H=10.10 | BOLL=[74343.27,74490.98] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 11:13:51,944 [signal] INFO: 价格=74466.92 | RSI=67.69 | MACD_H=10.10 | BOLL=[74343.27,74490.98] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 11:14:51,984 [signal] INFO: 价格=74495.52 | RSI=73.70 | MACD_H=12.94 | BOLL=[74343.68,74490.32] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:14:51,988 [signal] INFO: 价格=74495.52 | RSI=73.70 | MACD_H=12.94 | BOLL=[74343.68,74490.32] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:15:51,946 [signal] INFO: 价格=74466.00 | RSI=60.34 | MACD_H=12.25 | BOLL=[74344.19,74489.25] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 11:15:51,947 [signal] WARNING: >>> 触发 做空 信号! 来源: ['rsi', 'bollinger'] | 价格: 74466.00
+2026-04-20 11:15:51,947 [main] WARNING: >>> 信号触发[做空]，但ADB未连接，跳过下单
+2026-04-20 11:15:51,948 [signal] INFO: 价格=74466.00 | RSI=60.34 | MACD_H=12.25 | BOLL=[74344.19,74489.25] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 11:15:51,948 [signal] WARNING: >>> 触发 做空 信号! 来源: ['rsi', 'bollinger'] | 价格: 74466.00
+2026-04-20 11:15:51,948 [main] WARNING: >>> 信号触发[做空]，但ADB未连接，跳过下单
+2026-04-20 11:16:51,950 [signal] INFO: 价格=74428.70 | RSI=47.72 | MACD_H=8.87 | BOLL=[74344.16,74489.02] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:16:51,950 [signal] INFO: 价格=74428.70 | RSI=47.72 | MACD_H=8.87 | BOLL=[74344.16,74489.02] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:17:51,950 [signal] INFO: 价格=74394.56 | RSI=39.09 | MACD_H=4.16 | BOLL=[74342.35,74485.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:17:51,950 [signal] INFO: 价格=74394.56 | RSI=39.09 | MACD_H=4.16 | BOLL=[74342.35,74485.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:18:51,961 [signal] INFO: 价格=74408.06 | RSI=43.74 | MACD_H=1.90 | BOLL=[74342.05,74485.37] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:18:51,961 [signal] INFO: 价格=74408.06 | RSI=43.74 | MACD_H=1.90 | BOLL=[74342.05,74485.37] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:19:51,952 [signal] INFO: 价格=74425.15 | RSI=49.37 | MACD_H=1.51 | BOLL=[74342.66,74486.27] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:20:51,944 [signal] INFO: 价格=74533.66 | RSI=70.80 | MACD_H=8.15 | BOLL=[74331.80,74509.06] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:21:51,950 [signal] INFO: 价格=74503.01 | RSI=62.22 | MACD_H=9.94 | BOLL=[74333.90,74519.78] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 11:21:51,950 [signal] INFO: 同方向重复信号，跳过
+2026-04-20 11:22:51,957 [signal] INFO: 价格=74492.71 | RSI=59.43 | MACD_H=9.88 | BOLL=[74334.00,74527.82] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:23:51,958 [signal] INFO: 价格=74484.85 | RSI=57.17 | MACD_H=8.79 | BOLL=[74336.16,74533.76] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:24:51,960 [signal] INFO: 价格=74507.61 | RSI=61.99 | MACD_H=9.06 | BOLL=[74341.76,74541.30] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:25:51,972 [signal] INFO: 价格=74526.98 | RSI=65.78 | MACD_H=9.91 | BOLL=[74347.42,74550.72] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:26:51,933 [signal] INFO: 价格=74512.74 | RSI=60.65 | MACD_H=8.93 | BOLL=[74355.24,74555.97] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:27:51,989 [signal] INFO: 价格=74530.31 | RSI=64.59 | MACD_H=8.86 | BOLL=[74365.99,74561.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:28:51,948 [signal] INFO: 价格=74535.94 | RSI=65.85 | MACD_H=8.57 | BOLL=[74378.09,74565.10] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:29:51,961 [signal] INFO: 价格=74505.21 | RSI=53.78 | MACD_H=5.83 | BOLL=[74387.94,74565.59] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:30:51,936 [signal] INFO: 价格=74513.69 | RSI=56.33 | MACD_H=4.18 | BOLL=[74394.77,74567.87] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:31:51,937 [signal] INFO: 价格=74480.72 | RSI=45.16 | MACD_H=0.65 | BOLL=[74402.63,74566.15] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:32:51,935 [signal] INFO: 价格=74476.96 | RSI=44.01 | MACD_H=-2.01 | BOLL=[74402.73,74566.20] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 11:33:51,928 [signal] INFO: 价格=74512.92 | RSI=56.28 | MACD_H=-1.45 | BOLL=[74404.55,74568.98] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:34:51,929 [signal] INFO: 价格=74522.77 | RSI=59.11 | MACD_H=-0.56 | BOLL=[74404.49,74571.77] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:35:51,955 [signal] INFO: 价格=74495.99 | RSI=49.13 | MACD_H=-1.85 | BOLL=[74406.55,74572.70] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:36:51,923 [signal] INFO: 价格=74495.99 | RSI=49.13 | MACD_H=-2.73 | BOLL=[74414.75,74571.23] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:37:51,937 [signal] INFO: 价格=74500.09 | RSI=50.82 | MACD_H=-3.03 | BOLL=[74434.37,74562.16] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:38:51,955 [signal] INFO: 价格=74500.01 | RSI=50.78 | MACD_H=-3.21 | BOLL=[74454.17,74551.56] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:39:51,922 [signal] INFO: 价格=74527.74 | RSI=62.12 | MACD_H=-1.53 | BOLL=[74473.62,74542.37] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 11:40:51,933 [signal] INFO: 价格=74518.66 | RSI=57.15 | MACD_H=-1.11 | BOLL=[74474.53,74539.96] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 11:41:51,947 [signal] INFO: 价格=74537.41 | RSI=64.02 | MACD_H=0.26 | BOLL=[74473.79,74544.14] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 11:42:51,935 [signal] INFO: 价格=74558.64 | RSI=70.24 | MACD_H=2.33 | BOLL=[74471.83,74552.69] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:43:51,924 [signal] INFO: 价格=74575.65 | RSI=74.35 | MACD_H=4.45 | BOLL=[74469.84,74563.76] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:44:51,964 [signal] INFO: 价格=74575.64 | RSI=74.34 | MACD_H=5.39 | BOLL=[74466.96,74573.44] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:45:51,928 [signal] INFO: 价格=74596.68 | RSI=79.09 | MACD_H=6.88 | BOLL=[74460.87,74586.51] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:46:51,925 [signal] INFO: 价格=74594.84 | RSI=77.64 | MACD_H=7.15 | BOLL=[74458.02,74597.56] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:47:51,965 [signal] INFO: 价格=74562.86 | RSI=56.77 | MACD_H=4.71 | BOLL=[74457.99,74600.85] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 11:48:51,946 [signal] INFO: 价格=74600.00 | RSI=68.22 | MACD_H=5.10 | BOLL=[74454.85,74610.40] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:49:51,923 [signal] INFO: 价格=74595.12 | RSI=65.58 | MACD_H=4.54 | BOLL=[74455.89,74618.35] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:50:51,909 [signal] INFO: 价格=74581.66 | RSI=58.41 | MACD_H=2.87 | BOLL=[74457.82,74623.22] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:51:51,920 [signal] INFO: 价格=74556.00 | RSI=47.08 | MACD_H=-0.21 | BOLL=[74466.08,74622.48] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 11:52:51,909 [signal] INFO: 价格=74563.47 | RSI=50.31 | MACD_H=-1.88 | BOLL=[74476.44,74620.77] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:53:51,909 [signal] INFO: 价格=74576.68 | RSI=55.83 | MACD_H=-2.22 | BOLL=[74480.59,74623.00] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:54:52,007 [signal] INFO: 价格=74636.29 | RSI=72.00 | MACD_H=1.26 | BOLL=[74478.73,74636.21] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 11:55:51,909 [signal] INFO: 价格=74626.25 | RSI=67.22 | MACD_H=2.51 | BOLL=[74485.11,74642.86] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 11:55:51,909 [signal] INFO: 同方向重复信号，跳过
+2026-04-20 11:56:51,942 [signal] INFO: 价格=74622.90 | RSI=65.54 | MACD_H=2.71 | BOLL=[74493.98,74646.68] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:57:51,934 [signal] INFO: 价格=74640.64 | RSI=70.10 | MACD_H=3.59 | BOLL=[74502.30,74652.42] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 11:58:51,901 [signal] INFO: 价格=74639.57 | RSI=69.46 | MACD_H=3.63 | BOLL=[74513.51,74655.16] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 11:59:51,961 [signal] INFO: 价格=74634.00 | RSI=65.85 | MACD_H=2.86 | BOLL=[74520.68,74658.62] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:00:51,927 [signal] INFO: 价格=74615.76 | RSI=55.05 | MACD_H=0.79 | BOLL=[74532.93,74656.07] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:01:51,900 [signal] INFO: 价格=74614.42 | RSI=54.30 | MACD_H=-0.89 | BOLL=[74542.15,74654.56] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 12:02:08,935 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 12:02:08,948 [market_data] INFO: WebSocket 连接: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 12:02:18,996 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:02:25,897 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:02:25,898 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:02:31,691 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:02:51,926 [signal] INFO: 价格=74594.94 | RSI=44.14 | MACD_H=-3.41 | BOLL=[74546.95,74653.39] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:02:51,926 [signal] INFO: 价格=74594.94 | RSI=44.14 | MACD_H=-3.41 | BOLL=[74546.95,74653.39] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:03:51,932 [signal] INFO: 价格=74624.40 | RSI=57.89 | MACD_H=-3.18 | BOLL=[74549.63,74655.58] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:03:51,933 [signal] INFO: 价格=74624.40 | RSI=57.89 | MACD_H=-3.18 | BOLL=[74549.63,74655.58] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:04:51,915 [signal] INFO: 价格=74556.62 | RSI=35.01 | MACD_H=-7.45 | BOLL=[74546.16,74657.15] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 12:04:51,915 [signal] INFO: 价格=74556.62 | RSI=35.01 | MACD_H=-7.45 | BOLL=[74546.16,74657.15] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 12:05:32,556 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:05:38,569 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:05:51,899 [signal] INFO: 价格=74525.14 | RSI=28.90 | MACD_H=-11.97 | BOLL=[74533.31,74662.84] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:05:51,901 [signal] INFO: 价格=74525.14 | RSI=28.90 | MACD_H=-11.97 | BOLL=[74533.31,74662.84] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:06:51,905 [signal] INFO: 价格=74550.23 | RSI=38.74 | MACD_H=-12.78 | BOLL=[74527.80,74663.90] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 1, 'ma_cross': 0} | 多票=2 空票=0
+2026-04-20 12:06:51,905 [signal] WARNING: >>> 触发 做多 信号! 来源: ['rsi', 'bollinger'] | 价格: 74550.23
+2026-04-20 12:06:51,905 [main] WARNING: >>> 信号触发[做多]，但ADB未连接，跳过下单
+2026-04-20 12:06:51,905 [signal] INFO: 价格=74550.23 | RSI=38.74 | MACD_H=-12.78 | BOLL=[74527.80,74663.90] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 1, 'ma_cross': 0} | 多票=2 空票=0
+2026-04-20 12:06:51,906 [signal] WARNING: >>> 触发 做多 信号! 来源: ['rsi', 'bollinger'] | 价格: 74550.23
+2026-04-20 12:07:36,649 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:07:44,905 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:07:44,906 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:07:50,299 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:07:50,301 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:07:56,084 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:07:56,085 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:08:02,111 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:08:02,113 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:08:07,510 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:08:07,511 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:08:22,515 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:08:37,540 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:08:43,468 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:08:51,911 [signal] INFO: 价格=74560.79 | RSI=43.91 | MACD_H=-11.83 | BOLL=[74521.12,74664.77] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:08:51,913 [signal] INFO: 价格=74560.79 | RSI=44.35 | MACD_H=-11.98 | BOLL=[74520.35,74665.13] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:09:51,920 [signal] INFO: 价格=74532.82 | RSI=36.47 | MACD_H=-12.26 | BOLL=[74513.40,74666.26] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:09:51,921 [signal] INFO: 价格=74532.82 | RSI=37.12 | MACD_H=-12.33 | BOLL=[74512.70,74666.56] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:10:51,891 [signal] INFO: 价格=74538.93 | RSI=39.60 | MACD_H=-11.60 | BOLL=[74507.48,74667.50] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:10:51,892 [signal] INFO: 价格=74538.93 | RSI=39.07 | MACD_H=-11.59 | BOLL=[74508.14,74667.24] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:11:44,267 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:11:51,906 [signal] INFO: 价格=74515.25 | RSI=33.03 | MACD_H=-12.13 | BOLL=[74501.04,74670.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:11:59,295 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:12:05,964 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:12:11,672 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:12:51,895 [signal] INFO: 价格=74538.83 | RSI=43.14 | MACD_H=-10.37 | BOLL=[74497.85,74671.00] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:12:51,897 [signal] INFO: 价格=74538.83 | RSI=42.55 | MACD_H=-10.08 | BOLL=[74498.62,74670.50] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:13:51,893 [signal] INFO: 价格=74534.56 | RSI=41.82 | MACD_H=-9.01 | BOLL=[74493.09,74671.55] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:13:51,893 [signal] INFO: 价格=74534.56 | RSI=41.18 | MACD_H=-8.84 | BOLL=[74493.83,74671.08] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:14:51,914 [signal] INFO: 价格=74506.78 | RSI=34.01 | MACD_H=-9.44 | BOLL=[74484.45,74667.24] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:14:52,176 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:14:59,462 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:15:04,844 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:15:04,845 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:15:10,700 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:15:51,140 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:15:51,890 [signal] INFO: 价格=74491.99 | RSI=30.51 | MACD_H=-10.14 | BOLL=[74473.89,74664.37] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:15:57,976 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:16:03,529 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:16:51,892 [signal] INFO: 价格=74494.85 | RSI=31.24 | MACD_H=-9.81 | BOLL=[74466.19,74659.54] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 12:16:51,893 [signal] INFO: 价格=74494.85 | RSI=32.07 | MACD_H=-9.81 | BOLL=[74465.61,74659.85] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:16:56,049 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:17:01,739 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:17:01,739 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:17:07,809 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:17:07,810 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:17:13,917 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:17:19,612 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:17:19,613 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:17:25,184 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:17:51,916 [signal] INFO: 价格=74484.75 | RSI=29.38 | MACD_H=-9.65 | BOLL=[74459.06,74650.80] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:17:52,371 [signal] INFO: 价格=74484.75 | RSI=28.53 | MACD_H=-9.69 | BOLL=[74459.61,74650.53] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:18:45,963 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:18:51,723 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:18:51,724 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:18:51,925 [signal] INFO: 价格=74515.84 | RSI=45.58 | MACD_H=-6.97 | BOLL=[74459.80,74637.69] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 12:18:58,352 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:19:04,090 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:19:04,092 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:19:10,719 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:19:25,727 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:19:31,152 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:19:31,153 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:19:36,586 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:19:36,587 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:19:51,611 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:19:51,901 [signal] INFO: 价格=74466.56 | RSI=32.11 | MACD_H=-7.95 | BOLL=[74453.61,74627.14] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:19:57,140 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:20:51,900 [signal] INFO: 价格=74457.52 | RSI=30.22 | MACD_H=-8.60 | BOLL=[74445.78,74619.15] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:20:52,124 [signal] INFO: 价格=74457.52 | RSI=27.64 | MACD_H=-9.02 | BOLL=[74450.64,74628.30] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:21:17,900 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:21:24,579 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:21:51,883 [signal] INFO: 价格=74456.73 | RSI=30.04 | MACD_H=-8.45 | BOLL=[74440.50,74608.66] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:21:51,885 [signal] INFO: 价格=74456.73 | RSI=27.48 | MACD_H=-9.25 | BOLL=[74442.96,74620.08] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:22:25,031 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:22:30,643 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:22:45,664 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:22:51,320 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连...
+2026-04-20 12:22:51,878 [signal] INFO: 价格=74457.51 | RSI=30.51 | MACD_H=-7.70 | BOLL=[74435.31,74600.11] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:22:56,849 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:23:51,885 [signal] INFO: 价格=74465.61 | RSI=35.66 | MACD_H=-6.12 | BOLL=[74440.46,74579.08] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:23:51,888 [signal] INFO: 价格=74465.61 | RSI=33.38 | MACD_H=-7.19 | BOLL=[74434.75,74599.69] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 12:24:51,884 [signal] INFO: 价格=74457.53 | RSI=32.86 | MACD_H=-5.12 | BOLL=[74435.44,74574.18] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:24:51,884 [signal] INFO: 价格=74457.53 | RSI=30.71 | MACD_H=-6.21 | BOLL=[74438.60,74579.15] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:24:57,031 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:25:02,963 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:25:51,905 [signal] INFO: 价格=74493.49 | RSI=50.87 | MACD_H=-2.77 | BOLL=[74438.71,74572.72] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:25:51,905 [signal] INFO: 价格=74493.49 | RSI=52.16 | MACD_H=-1.72 | BOLL=[74434.35,74572.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:26:51,889 [signal] INFO: 价格=74503.90 | RSI=56.35 | MACD_H=1.39 | BOLL=[74435.48,74566.35] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 12:26:52,337 [signal] INFO: 价格=74503.90 | RSI=55.22 | MACD_H=0.41 | BOLL=[74438.25,74571.07] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 12:27:51,882 [signal] INFO: 价格=74492.46 | RSI=50.72 | MACD_H=2.74 | BOLL=[74435.90,74560.77] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:27:52,107 [signal] INFO: 价格=74492.46 | RSI=49.64 | MACD_H=1.86 | BOLL=[74438.59,74564.95] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:28:26,698 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:28:36,720 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:28:46,743 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:28:51,892 [signal] INFO: 价格=74499.99 | RSI=54.19 | MACD_H=4.14 | BOLL=[74439.79,74550.80] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:28:56,763 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:29:06,795 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:29:16,824 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:29:26,856 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:29:36,878 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:29:46,895 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:29:51,910 [signal] INFO: 价格=74500.00 | RSI=54.20 | MACD_H=4.99 | BOLL=[74440.80,74546.51] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 12:29:56,918 [market_data] WARNING: WebSocket 断开: [WinError 64] 指定的网络名不再可用。，5秒后重连...
+2026-04-20 12:30:02,316 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:30:02,317 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:30:07,937 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:30:07,939 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:30:13,655 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:30:51,884 [signal] INFO: 价格=74481.42 | RSI=44.00 | MACD_H=4.27 | BOLL=[74441.99,74539.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:30:51,885 [signal] INFO: 价格=74481.42 | RSI=44.26 | MACD_H=3.14 | BOLL=[74441.55,74550.05] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:31:51,882 [signal] INFO: 价格=74491.66 | RSI=49.98 | MACD_H=4.42 | BOLL=[74442.11,74537.09] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:31:51,883 [signal] INFO: 价格=74491.66 | RSI=49.66 | MACD_H=3.68 | BOLL=[74442.21,74545.27] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 12:32:51,891 [signal] INFO: 价格=74468.43 | RSI=39.62 | MACD_H=2.53 | BOLL=[74441.99,74538.44] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 12:32:51,893 [signal] INFO: 价格=74468.43 | RSI=39.06 | MACD_H=2.97 | BOLL=[74443.53,74528.63] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:33:15,978 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:33:21,665 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:33:31,917 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:33:37,856 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:33:51,885 [signal] INFO: 价格=74471.77 | RSI=41.19 | MACD_H=2.28 | BOLL=[74446.31,74519.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 12:33:51,887 [signal] INFO: 价格=74471.77 | RSI=41.58 | MACD_H=2.07 | BOLL=[74441.16,74534.25] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:34:18,047 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:34:23,815 [market_data] WARNING: WebSocket 断开: ，5秒后重连...
+2026-04-20 12:34:23,816 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 12:34:38,828 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:34:45,521 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:34:51,869 [signal] INFO: 价格=74512.19 | RSI=59.80 | MACD_H=4.42 | BOLL=[74444.46,74528.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:34:51,874 [signal] INFO: 价格=74512.19 | RSI=60.50 | MACD_H=4.46 | BOLL=[74445.81,74520.61] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 12:35:51,879 [signal] INFO: 价格=74480.96 | RSI=46.80 | MACD_H=3.75 | BOLL=[74445.47,74519.85] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:35:52,107 [signal] INFO: 价格=74480.96 | RSI=46.79 | MACD_H=3.83 | BOLL=[74448.07,74519.32] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 12:36:05,975 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:36:11,670 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:36:51,880 [signal] INFO: 价格=74477.79 | RSI=45.59 | MACD_H=3.04 | BOLL=[74444.99,74518.62] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:36:51,884 [signal] INFO: 价格=74477.79 | RSI=45.63 | MACD_H=3.22 | BOLL=[74448.17,74516.31] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 12:37:51,873 [signal] INFO: 价格=74480.95 | RSI=47.16 | MACD_H=2.76 | BOLL=[74444.82,74518.41] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:37:51,876 [signal] INFO: 价格=74480.95 | RSI=47.14 | MACD_H=3.01 | BOLL=[74447.91,74515.47] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 12:38:36,125 [main] INFO: 已手动停止监控
+2026-04-20 12:38:38,066 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连...
+2026-04-20 12:38:47,236 [main] ERROR: 历史K线加载失败: HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=10)
+2026-04-20 12:38:51,884 [signal] INFO: 价格=74480.00 | RSI=46.69 | MACD_H=2.51 | BOLL=[74446.55,74513.10] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:38:53,089 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连...
+2026-04-20 12:38:58,823 [market_data] INFO: WebSocket 已连接
+2026-04-20 12:39:51,875 [signal] INFO: 价格=74479.99 | RSI=46.69 | MACD_H=2.34 | BOLL=[74447.78,74513.21] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 12:40:51,874 [signal] INFO: 价格=74474.01 | RSI=43.11 | MACD_H=1.84 | BOLL=[74450.17,74512.47] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:41:51,923 [signal] INFO: 价格=74450.00 | RSI=31.81 | MACD_H=0.00 | BOLL=[74448.66,74513.31] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:42:51,889 [signal] INFO: 价格=74446.67 | RSI=30.53 | MACD_H=-1.25 | BOLL=[74446.25,74514.63] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 12:43:51,858 [signal] INFO: 价格=74446.67 | RSI=30.53 | MACD_H=-1.86 | BOLL=[74442.76,74516.23] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:44:51,878 [signal] INFO: 价格=74465.43 | RSI=46.64 | MACD_H=-0.83 | BOLL=[74443.94,74515.83] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:45:51,869 [signal] INFO: 价格=74521.57 | RSI=70.37 | MACD_H=3.55 | BOLL=[74441.36,74521.23] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 12:46:51,880 [signal] INFO: 价格=74563.48 | RSI=78.58 | MACD_H=8.90 | BOLL=[74431.28,74537.26] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 12:47:51,869 [signal] INFO: 价格=74562.86 | RSI=78.21 | MACD_H=11.83 | BOLL=[74424.70,74550.88] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:48:51,869 [signal] INFO: 价格=74542.78 | RSI=66.51 | MACD_H=11.83 | BOLL=[74422.58,74557.29] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 12:48:51,869 [signal] WARNING: >>> 触发 做空 信号! 来源: ['rsi', 'bollinger'] | 价格: 74542.78
+2026-04-20 12:48:51,869 [main] WARNING: >>> 信号触发[做空]，但ADB未连接，跳过下单
+2026-04-20 12:49:51,869 [signal] INFO: 价格=74570.91 | RSI=73.03 | MACD_H=13.04 | BOLL=[74417.47,74569.49] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:50:51,865 [signal] INFO: 价格=74588.05 | RSI=76.28 | MACD_H=14.22 | BOLL=[74412.65,74584.97] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:51:51,853 [signal] INFO: 价格=74578.38 | RSI=70.73 | MACD_H=13.56 | BOLL=[74410.38,74595.91] | 信号={'rsi': 0, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 12:52:51,856 [signal] INFO: 价格=74570.92 | RSI=66.44 | MACD_H=11.90 | BOLL=[74412.47,74604.07] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 12:53:51,883 [signal] INFO: 价格=74598.63 | RSI=73.37 | MACD_H=11.93 | BOLL=[74412.72,74616.51] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:54:51,859 [signal] INFO: 价格=74579.60 | RSI=63.05 | MACD_H=9.99 | BOLL=[74412.24,74623.72] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 12:55:51,860 [signal] INFO: 价格=74546.54 | RSI=49.18 | MACD_H=6.00 | BOLL=[74416.25,74626.27] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:56:51,902 [signal] INFO: 价格=74546.54 | RSI=49.18 | MACD_H=3.04 | BOLL=[74421.12,74628.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:57:51,849 [signal] INFO: 价格=74564.85 | RSI=56.27 | MACD_H=2.04 | BOLL=[74425.94,74631.84] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:58:51,859 [signal] INFO: 价格=74564.00 | RSI=55.85 | MACD_H=1.09 | BOLL=[74431.62,74634.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 12:59:51,877 [signal] INFO: 价格=74567.64 | RSI=57.42 | MACD_H=0.50 | BOLL=[74438.01,74636.95] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:00:51,856 [signal] INFO: 价格=74525.13 | RSI=38.88 | MACD_H=-2.76 | BOLL=[74444.67,74635.39] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 13:01:51,840 [signal] INFO: 价格=74500.99 | RSI=32.10 | MACD_H=-6.37 | BOLL=[74454.54,74630.62] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:02:51,849 [signal] INFO: 价格=74489.64 | RSI=29.32 | MACD_H=-9.16 | BOLL=[74464.40,74625.06] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 13:03:51,844 [signal] INFO: 价格=74443.80 | RSI=20.90 | MACD_H=-13.48 | BOLL=[74463.55,74625.63] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:04:51,864 [signal] INFO: 价格=74455.66 | RSI=27.14 | MACD_H=-14.81 | BOLL=[74461.06,74627.13] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:05:51,862 [signal] INFO: 价格=74434.82 | RSI=23.40 | MACD_H=-16.26 | BOLL=[74444.33,74635.19] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:06:51,847 [signal] INFO: 价格=74353.45 | RSI=14.43 | MACD_H=-21.53 | BOLL=[74404.78,74653.74] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:07:51,853 [signal] INFO: 价格=74348.77 | RSI=14.07 | MACD_H=-23.98 | BOLL=[74372.52,74664.59] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:08:51,866 [signal] INFO: 价格=74328.54 | RSI=12.52 | MACD_H=-25.46 | BOLL=[74340.60,74675.09] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:09:51,855 [signal] INFO: 价格=74351.48 | RSI=23.54 | MACD_H=-23.45 | BOLL=[74319.15,74674.59] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 1, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 13:10:51,836 [signal] INFO: 价格=74279.98 | RSI=16.20 | MACD_H=-25.33 | BOLL=[74285.56,74677.38] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:11:51,871 [signal] INFO: 价格=74279.92 | RSI=16.19 | MACD_H=-24.93 | BOLL=[74257.41,74675.68] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:12:51,843 [signal] INFO: 价格=74296.25 | RSI=23.45 | MACD_H=-22.03 | BOLL=[74236.94,74668.69] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:13:51,848 [signal] INFO: 价格=74304.45 | RSI=27.11 | MACD_H=-18.17 | BOLL=[74223.89,74652.31] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:14:51,852 [signal] INFO: 价格=74355.36 | RSI=45.69 | MACD_H=-11.15 | BOLL=[74220.13,74633.65] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 13:15:51,839 [signal] INFO: 价格=74281.07 | RSI=31.97 | MACD_H=-10.48 | BOLL=[74205.21,74622.02] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:16:51,849 [signal] INFO: 价格=74268.39 | RSI=30.18 | MACD_H=-9.87 | BOLL=[74191.52,74607.90] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:17:51,837 [signal] INFO: 价格=74269.79 | RSI=30.67 | MACD_H=-8.41 | BOLL=[74183.97,74585.94] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:18:51,853 [signal] INFO: 价格=74264.20 | RSI=29.71 | MACD_H=-6.92 | BOLL=[74180.23,74559.71] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:19:51,852 [signal] INFO: 价格=74221.15 | RSI=23.21 | MACD_H=-7.86 | BOLL=[74175.40,74529.89] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:20:51,836 [signal] INFO: 价格=74193.09 | RSI=19.93 | MACD_H=-9.31 | BOLL=[74164.42,74507.66] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:21:51,870 [signal] INFO: 价格=74201.39 | RSI=23.61 | MACD_H=-8.65 | BOLL=[74157.53,74484.59] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:22:51,834 [signal] INFO: 价格=74216.77 | RSI=30.45 | MACD_H=-6.24 | BOLL=[74157.46,74457.37] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 13:23:51,846 [signal] INFO: 价格=74178.67 | RSI=24.25 | MACD_H=-6.25 | BOLL=[74147.94,74440.38] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:24:51,860 [signal] INFO: 价格=74150.00 | RSI=20.60 | MACD_H=-7.16 | BOLL=[74139.65,74418.11] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:25:51,837 [signal] INFO: 价格=74193.42 | RSI=37.12 | MACD_H=-3.98 | BOLL=[74142.71,74390.90] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 13:26:51,839 [signal] INFO: 价格=74147.99 | RSI=29.67 | MACD_H=-4.06 | BOLL=[74128.86,74384.20] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:27:51,837 [signal] INFO: 价格=74141.97 | RSI=28.79 | MACD_H=-3.65 | BOLL=[74116.60,74375.79] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:28:51,822 [signal] INFO: 价格=74166.65 | RSI=37.58 | MACD_H=-0.99 | BOLL=[74109.87,74366.33] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 13:29:51,843 [signal] INFO: 价格=74139.55 | RSI=32.50 | MACD_H=-0.36 | BOLL=[74103.55,74351.46] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:30:51,825 [signal] INFO: 价格=74121.00 | RSI=29.36 | MACD_H=-0.49 | BOLL=[74089.82,74349.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:31:51,861 [signal] INFO: 价格=74150.45 | RSI=39.97 | MACD_H=1.98 | BOLL=[74083.13,74343.04] | 信号={'rsi': 1, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=2 空票=0
+2026-04-20 13:31:51,861 [signal] WARNING: >>> 触发 做多 信号! 来源: ['rsi', 'macd'] | 价格: 74150.45
+2026-04-20 13:31:51,861 [main] WARNING: >>> 信号触发[做多]，但ADB未连接，跳过下单
+2026-04-20 13:33:51,863 [signal] INFO: 价格=74179.85 | RSI=49.09 | MACD_H=8.49 | BOLL=[74083.41,74318.01] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:34:51,826 [signal] INFO: 价格=74164.41 | RSI=44.52 | MACD_H=9.52 | BOLL=[74096.95,74285.36] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:35:51,825 [signal] INFO: 价格=74170.85 | RSI=46.90 | MACD_H=10.66 | BOLL=[74100.68,74270.61] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:36:51,814 [signal] INFO: 价格=74221.40 | RSI=61.75 | MACD_H=14.61 | BOLL=[74105.30,74261.29] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:37:51,815 [signal] INFO: 价格=74198.61 | RSI=53.91 | MACD_H=15.38 | BOLL=[74112.04,74247.44] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 13:38:51,836 [signal] INFO: 价格=74168.39 | RSI=45.13 | MACD_H=13.63 | BOLL=[74119.36,74230.54] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:39:51,824 [signal] INFO: 价格=74156.94 | RSI=42.14 | MACD_H=11.54 | BOLL=[74119.90,74223.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:40:51,806 [signal] INFO: 价格=74170.36 | RSI=46.91 | MACD_H=10.92 | BOLL=[74119.70,74221.50] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:41:51,826 [signal] INFO: 价格=74181.79 | RSI=50.88 | MACD_H=11.09 | BOLL=[74120.40,74218.84] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:42:51,816 [signal] INFO: 价格=74211.75 | RSI=59.96 | MACD_H=12.91 | BOLL=[74121.07,74217.67] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:43:51,832 [signal] INFO: 价格=74200.00 | RSI=55.33 | MACD_H=12.98 | BOLL=[74120.45,74220.42] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:44:51,847 [signal] INFO: 价格=74119.85 | RSI=34.43 | MACD_H=7.56 | BOLL=[74114.91,74222.95] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:45:51,823 [signal] INFO: 价格=74163.89 | RSI=47.10 | MACD_H=6.87 | BOLL=[74114.59,74220.31] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:46:51,829 [signal] INFO: 价格=74158.00 | RSI=45.73 | MACD_H=6.00 | BOLL=[74115.65,74220.25] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:47:51,811 [signal] INFO: 价格=74192.30 | RSI=54.57 | MACD_H=7.61 | BOLL=[74118.57,74222.37] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 13:48:51,852 [signal] INFO: 价格=74212.43 | RSI=59.09 | MACD_H=9.76 | BOLL=[74117.79,74227.73] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:49:51,828 [signal] INFO: 价格=74208.38 | RSI=57.75 | MACD_H=10.58 | BOLL=[74121.36,74231.04] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 13:50:51,802 [signal] INFO: 价格=74240.78 | RSI=65.03 | MACD_H=12.82 | BOLL=[74126.61,74237.77] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:51:51,815 [signal] INFO: 价格=74225.59 | RSI=59.49 | MACD_H=12.76 | BOLL=[74129.31,74242.58] | 信号={'rsi': 0, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 13:52:51,809 [signal] INFO: 价格=74220.24 | RSI=57.50 | MACD_H=11.87 | BOLL=[74130.08,74246.51] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:53:51,805 [signal] INFO: 价格=74235.22 | RSI=61.65 | MACD_H=11.78 | BOLL=[74129.54,74252.58] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:54:51,814 [signal] INFO: 价格=74297.20 | RSI=73.84 | MACD_H=15.16 | BOLL=[74122.07,74273.33] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:55:51,800 [signal] INFO: 价格=74297.20 | RSI=73.84 | MACD_H=16.55 | BOLL=[74118.02,74290.01] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:56:51,808 [signal] INFO: 价格=74286.91 | RSI=68.99 | MACD_H=15.93 | BOLL=[74114.20,74300.39] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 13:56:51,808 [signal] WARNING: >>> 触发 做空 信号! 来源: ['rsi', 'bollinger'] | 价格: 74286.91
+2026-04-20 13:56:51,808 [main] WARNING: >>> 信号触发[做空]，但ADB未连接，跳过下单
+2026-04-20 13:58:51,801 [signal] INFO: 价格=74263.99 | RSI=58.74 | MACD_H=10.66 | BOLL=[74118.70,74311.57] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 13:59:51,845 [signal] INFO: 价格=74264.15 | RSI=58.80 | MACD_H=8.61 | BOLL=[74125.69,74315.30] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:00:51,809 [signal] INFO: 价格=74263.91 | RSI=58.67 | MACD_H=6.77 | BOLL=[74131.50,74318.85] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:01:51,802 [signal] INFO: 价格=74297.20 | RSI=69.40 | MACD_H=7.29 | BOLL=[74134.50,74327.39] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:02:51,802 [signal] INFO: 价格=74307.65 | RSI=72.04 | MACD_H=7.79 | BOLL=[74134.19,74337.29] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:03:51,794 [signal] INFO: 价格=74415.68 | RSI=86.20 | MACD_H=14.46 | BOLL=[74119.76,74373.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:04:51,801 [signal] INFO: 价格=74382.43 | RSI=73.06 | MACD_H=15.60 | BOLL=[74133.70,74385.60] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:05:51,809 [signal] INFO: 价格=74393.92 | RSI=74.60 | MACD_H=16.03 | BOLL=[74140.37,74401.94] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:06:51,789 [signal] INFO: 价格=74356.03 | RSI=61.25 | MACD_H=12.80 | BOLL=[74156.18,74405.93] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:07:51,798 [signal] INFO: 价格=74366.64 | RSI=63.37 | MACD_H=10.52 | BOLL=[74166.57,74412.98] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:08:51,788 [signal] INFO: 价格=74361.55 | RSI=61.51 | MACD_H=7.93 | BOLL=[74175.61,74418.85] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:09:51,812 [signal] INFO: 价格=74366.63 | RSI=62.77 | MACD_H=5.91 | BOLL=[74187.14,74423.14] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:10:51,790 [signal] INFO: 价格=74350.31 | RSI=55.98 | MACD_H=2.97 | BOLL=[74194.93,74426.31] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:11:51,787 [signal] INFO: 价格=74282.24 | RSI=36.81 | MACD_H=-3.70 | BOLL=[74203.60,74423.30] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:12:51,783 [signal] INFO: 价格=74302.86 | RSI=43.57 | MACD_H=-6.69 | BOLL=[74216.17,74418.99] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:13:51,780 [signal] INFO: 价格=74316.41 | RSI=47.80 | MACD_H=-7.65 | BOLL=[74227.50,74415.78] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:14:51,794 [signal] INFO: 价格=74297.54 | RSI=42.66 | MACD_H=-9.34 | BOLL=[74227.54,74415.78] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 14:15:51,780 [signal] INFO: 价格=74278.30 | RSI=37.87 | MACD_H=-11.40 | BOLL=[74225.26,74416.17] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:16:51,789 [signal] INFO: 价格=74295.81 | RSI=44.42 | MACD_H=-11.22 | BOLL=[74226.26,74416.06] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:17:51,802 [signal] INFO: 价格=74329.39 | RSI=54.94 | MACD_H=-8.59 | BOLL=[74233.96,74415.30] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:18:51,813 [signal] INFO: 价格=74370.88 | RSI=64.51 | MACD_H=-4.03 | BOLL=[74241.67,74418.29] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:19:51,799 [signal] INFO: 价格=74400.91 | RSI=69.86 | MACD_H=0.77 | BOLL=[74248.77,74424.86] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 14:20:51,787 [signal] INFO: 价格=74396.41 | RSI=68.08 | MACD_H=3.26 | BOLL=[74258.45,74428.43] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 14:21:51,796 [signal] INFO: 价格=74350.80 | RSI=52.50 | MACD_H=1.55 | BOLL=[74263.79,74428.45] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:22:51,783 [signal] INFO: 价格=74335.29 | RSI=48.17 | MACD_H=-0.79 | BOLL=[74266.89,74428.11] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:23:51,822 [signal] INFO: 价格=74340.06 | RSI=49.64 | MACD_H=-2.11 | BOLL=[74269.41,74418.03] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:24:51,795 [signal] INFO: 价格=74353.20 | RSI=53.81 | MACD_H=-2.17 | BOLL=[74269.93,74414.59] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:25:51,780 [signal] INFO: 价格=74361.71 | RSI=56.51 | MACD_H=-1.74 | BOLL=[74271.63,74409.66] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:26:51,771 [signal] INFO: 价格=74358.35 | RSI=55.04 | MACD_H=-1.78 | BOLL=[74271.64,74409.89] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:27:51,769 [signal] INFO: 价格=74378.55 | RSI=61.89 | MACD_H=-0.59 | BOLL=[74271.16,74411.56] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:28:51,767 [signal] INFO: 价格=74382.40 | RSI=63.12 | MACD_H=0.25 | BOLL=[74270.43,74414.37] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 14:29:51,799 [signal] INFO: 价格=74344.14 | RSI=46.03 | MACD_H=-1.85 | BOLL=[74270.16,74412.40] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:30:51,765 [signal] INFO: 价格=74416.17 | RSI=66.02 | MACD_H=1.35 | BOLL=[74266.34,74422.80] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 14:31:51,764 [signal] INFO: 价格=74439.34 | RSI=70.12 | MACD_H=4.59 | BOLL=[74269.41,74435.45] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:32:51,773 [signal] INFO: 价格=74455.66 | RSI=72.80 | MACD_H=7.24 | BOLL=[74268.97,74451.16] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:33:51,790 [signal] INFO: 价格=74488.00 | RSI=77.41 | MACD_H=10.38 | BOLL=[74264.26,74473.03] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:34:51,766 [signal] INFO: 价格=74513.01 | RSI=80.39 | MACD_H=13.17 | BOLL=[74262.85,74495.99] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:35:51,765 [signal] INFO: 价格=74548.20 | RSI=83.84 | MACD_H=16.22 | BOLL=[74264.41,74521.42] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:36:51,769 [signal] INFO: 价格=74543.24 | RSI=81.50 | MACD_H=16.68 | BOLL=[74269.14,74541.43] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:37:51,769 [signal] INFO: 价格=74526.82 | RSI=73.67 | MACD_H=14.71 | BOLL=[74273.92,74556.39] | 信号={'rsi': 0, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:38:51,765 [signal] INFO: 价格=74520.20 | RSI=70.52 | MACD_H=11.91 | BOLL=[74275.86,74569.38] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:39:51,771 [signal] INFO: 价格=74574.96 | RSI=79.07 | MACD_H=12.64 | BOLL=[74270.75,74591.90] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:40:51,747 [signal] INFO: 价格=74709.67 | RSI=88.52 | MACD_H=20.61 | BOLL=[74246.86,74647.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:41:51,782 [signal] INFO: 价格=74778.70 | RSI=90.94 | MACD_H=28.47 | BOLL=[74226.77,74710.00] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:42:51,765 [signal] INFO: 价格=74791.25 | RSI=91.32 | MACD_H=32.16 | BOLL=[74219.88,74762.48] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:43:51,780 [signal] INFO: 价格=74738.00 | RSI=75.65 | MACD_H=28.79 | BOLL=[74228.88,74793.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:44:51,822 [signal] INFO: 价格=74781.29 | RSI=79.02 | MACD_H=27.26 | BOLL=[74236.81,74828.16] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:45:51,745 [signal] INFO: 价格=74752.92 | RSI=71.52 | MACD_H=22.33 | BOLL=[74252.41,74851.67] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:46:51,783 [signal] INFO: 价格=74737.19 | RSI=67.43 | MACD_H=16.28 | BOLL=[74274.85,74867.12] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:47:51,749 [signal] INFO: 价格=74796.58 | RSI=73.93 | MACD_H=14.60 | BOLL=[74294.03,74889.75] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:48:51,767 [signal] INFO: 价格=74802.00 | RSI=74.47 | MACD_H=12.28 | BOLL=[74317.89,74907.84] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:49:51,764 [signal] INFO: 价格=74760.28 | RSI=62.96 | MACD_H=6.63 | BOLL=[74359.48,74907.87] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:50:51,775 [signal] INFO: 价格=74706.88 | RSI=51.25 | MACD_H=-1.56 | BOLL=[74391.40,74905.01] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:51:51,743 [signal] INFO: 价格=74694.62 | RSI=48.85 | MACD_H=-8.29 | BOLL=[74422.22,74899.73] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:52:51,776 [signal] INFO: 价格=74699.77 | RSI=49.99 | MACD_H=-12.62 | BOLL=[74453.46,74892.90] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:53:51,793 [signal] INFO: 价格=74718.03 | RSI=54.16 | MACD_H=-14.35 | BOLL=[74481.48,74887.88] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:54:51,754 [signal] INFO: 价格=74707.23 | RSI=51.24 | MACD_H=-16.19 | BOLL=[74506.98,74881.80] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:55:51,745 [signal] INFO: 价格=74700.26 | RSI=49.27 | MACD_H=-17.71 | BOLL=[74527.00,74876.99] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:56:51,744 [signal] INFO: 价格=74750.25 | RSI=61.54 | MACD_H=-15.29 | BOLL=[74552.28,74872.41] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:57:51,747 [signal] INFO: 价格=74802.39 | RSI=70.21 | MACD_H=-10.34 | BOLL=[74586.13,74866.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 14:58:51,771 [signal] INFO: 价格=74770.07 | RSI=60.46 | MACD_H=-9.44 | BOLL=[74634.31,74842.92] | 信号={'rsi': -1, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 14:59:51,772 [signal] INFO: 价格=74786.59 | RSI=63.45 | MACD_H=-7.98 | BOLL=[74674.80,74823.60] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:00:51,750 [signal] INFO: 价格=74849.32 | RSI=72.56 | MACD_H=-3.28 | BOLL=[74672.32,74840.04] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:01:51,734 [signal] INFO: 价格=74819.81 | RSI=63.91 | MACD_H=-2.68 | BOLL=[74670.35,74846.12] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 15:01:51,734 [signal] INFO: 同方向重复信号，跳过
+2026-04-20 15:02:51,744 [signal] INFO: 价格=74839.58 | RSI=66.96 | MACD_H=-1.52 | BOLL=[74666.81,74854.49] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:03:51,761 [signal] INFO: 价格=74764.86 | RSI=48.96 | MACD_H=-6.11 | BOLL=[74668.72,74855.27] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:04:51,736 [signal] INFO: 价格=74767.60 | RSI=49.53 | MACD_H=-9.10 | BOLL=[74668.42,74854.21] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:05:51,730 [signal] INFO: 价格=74750.00 | RSI=45.72 | MACD_H=-12.20 | BOLL=[74668.21,74854.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:06:51,807 [signal] INFO: 价格=74736.35 | RSI=42.78 | MACD_H=-14.94 | BOLL=[74668.12,74854.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:07:51,732 [signal] INFO: 价格=74702.18 | RSI=36.07 | MACD_H=-18.58 | BOLL=[74661.52,74851.29] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 15:08:51,761 [signal] INFO: 价格=74757.02 | RSI=50.46 | MACD_H=-16.87 | BOLL=[74661.59,74846.71] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:09:51,746 [signal] INFO: 价格=74757.40 | RSI=50.55 | MACD_H=-15.33 | BOLL=[74661.48,74846.54] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:10:51,738 [signal] INFO: 价格=74783.24 | RSI=56.66 | MACD_H=-12.32 | BOLL=[74667.11,74848.55] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:11:51,760 [signal] INFO: 价格=74770.10 | RSI=52.83 | MACD_H=-11.01 | BOLL=[74675.55,74847.65] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:12:51,726 [signal] INFO: 价格=74811.48 | RSI=62.13 | MACD_H=-7.33 | BOLL=[74683.45,74850.93] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 1} | 多票=1 空票=0
+2026-04-20 15:13:51,734 [signal] INFO: 价格=74812.83 | RSI=62.41 | MACD_H=-4.89 | BOLL=[74689.13,74854.73] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:14:51,742 [signal] INFO: 价格=74802.00 | RSI=58.42 | MACD_H=-4.12 | BOLL=[74698.50,74854.83] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:15:51,765 [signal] INFO: 价格=74750.01 | RSI=43.16 | MACD_H=-7.06 | BOLL=[74708.02,74850.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:16:51,725 [signal] INFO: 价格=74753.24 | RSI=44.21 | MACD_H=-8.63 | BOLL=[74708.40,74850.20] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:17:51,744 [signal] INFO: 价格=74816.71 | RSI=60.62 | MACD_H=-5.39 | BOLL=[74707.92,74852.12] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:18:51,729 [signal] INFO: 价格=74813.34 | RSI=59.55 | MACD_H=-3.57 | BOLL=[74708.82,74855.54] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:19:51,722 [signal] INFO: 价格=74911.91 | RSI=74.68 | MACD_H=3.79 | BOLL=[74695.79,74881.11] | 信号={'rsi': 0, 'macd': 1, 'bollinger': 0, 'ma_cross': 0} | 多票=1 空票=0
+2026-04-20 15:20:51,766 [signal] INFO: 价格=75029.89 | RSI=83.30 | MACD_H=15.46 | BOLL=[74658.99,74935.96] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:21:51,718 [signal] INFO: 价格=75235.61 | RSI=90.09 | MACD_H=34.79 | BOLL=[74582.17,75054.36] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:22:51,733 [signal] INFO: 价格=75257.78 | RSI=90.57 | MACD_H=46.11 | BOLL=[74534.98,75143.37] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:23:51,724 [signal] INFO: 价格=75459.63 | RSI=93.74 | MACD_H=63.18 | BOLL=[74469.45,75278.39] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:24:51,729 [signal] INFO: 价格=75380.21 | RSI=81.34 | MACD_H=64.86 | BOLL=[74447.55,75361.55] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:25:51,712 [signal] INFO: 价格=75265.82 | RSI=66.68 | MACD_H=54.43 | BOLL=[74453.35,75407.32] | 信号={'rsi': -1, 'macd': 0, 'bollinger': -1, 'ma_cross': 0} | 多票=0 空票=2
+2026-04-20 15:25:51,712 [signal] INFO: 同方向重复信号，跳过
+2026-04-20 15:26:51,724 [signal] INFO: 价格=75167.80 | RSI=56.59 | MACD_H=37.88 | BOLL=[74472.95,75430.87] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:27:51,711 [signal] INFO: 价格=75216.75 | RSI=60.07 | MACD_H=27.65 | BOLL=[74499.82,75455.46] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:28:51,716 [signal] INFO: 价格=75158.71 | RSI=54.13 | MACD_H=15.03 | BOLL=[74524.94,75470.50] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:29:51,746 [signal] INFO: 价格=75211.03 | RSI=58.41 | MACD_H=8.58 | BOLL=[74552.42,75488.39] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:30:51,725 [signal] INFO: 价格=75139.33 | RSI=50.91 | MACD_H=-1.60 | BOLL=[74580.69,75495.73] | 信号={'rsi': 0, 'macd': -1, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=1
+2026-04-20 15:31:51,718 [signal] INFO: 价格=75037.51 | RSI=42.05 | MACD_H=-15.50 | BOLL=[74610.86,75492.30] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:32:51,708 [signal] INFO: 价格=75150.00 | RSI=52.57 | MACD_H=-17.29 | BOLL=[74640.14,75496.87] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:33:51,704 [signal] INFO: 价格=75083.20 | RSI=46.76 | MACD_H=-22.80 | BOLL=[74670.04,75494.01] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:34:51,747 [signal] INFO: 价格=75069.74 | RSI=45.58 | MACD_H=-26.90 | BOLL=[74703.79,75487.03] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:35:51,705 [signal] INFO: 价格=75022.01 | RSI=41.34 | MACD_H=-32.02 | BOLL=[74748.68,75469.35] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': -1} | 多票=0 空票=1
+2026-04-20 15:36:51,697 [signal] INFO: 价格=74937.53 | RSI=34.74 | MACD_H=-39.79 | BOLL=[74786.46,75449.99] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:37:51,706 [signal] INFO: 价格=74912.46 | RSI=32.94 | MACD_H=-44.93 | BOLL=[74806.37,75439.65] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:38:51,751 [signal] INFO: 价格=74938.81 | RSI=36.91 | MACD_H=-44.76 | BOLL=[74833.13,75425.45] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:39:51,705 [signal] INFO: 价格=74936.00 | RSI=36.64 | MACD_H=-43.04 | BOLL=[74837.70,75423.28] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:40:51,704 [signal] INFO: 价格=74949.99 | RSI=39.17 | MACD_H=-39.27 | BOLL=[74826.24,75426.75] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:41:51,704 [signal] INFO: 价格=74939.10 | RSI=37.81 | MACD_H=-35.90 | BOLL=[74805.21,75418.13] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:42:51,701 [signal] INFO: 价格=74943.77 | RSI=38.86 | MACD_H=-31.89 | BOLL=[74788.89,75403.05] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:43:51,699 [signal] INFO: 价格=74959.33 | RSI=42.57 | MACD_H=-26.92 | BOLL=[74808.12,75333.79] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:44:51,718 [signal] INFO: 价格=74947.53 | RSI=40.42 | MACD_H=-23.29 | BOLL=[74823.20,75275.44] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:45:51,697 [signal] INFO: 价格=74950.79 | RSI=41.37 | MACD_H=-19.69 | BOLL=[74826.92,75240.22] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:46:51,708 [signal] INFO: 价格=74978.69 | RSI=49.29 | MACD_H=-14.66 | BOLL=[74825.76,75222.47] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:47:51,726 [signal] INFO: 价格=74997.96 | RSI=54.22 | MACD_H=-9.53 | BOLL=[74835.46,75190.89] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:48:51,699 [signal] INFO: 价格=75005.83 | RSI=56.23 | MACD_H=-5.30 | BOLL=[74840.84,75170.22] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:49:51,700 [signal] INFO: 价格=74856.62 | RSI=28.71 | MACD_H=-11.88 | BOLL=[74839.98,75135.64] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:50:51,693 [signal] INFO: 价格=74762.47 | RSI=21.17 | MACD_H=-21.34 | BOLL=[74807.73,75130.21] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 15:51:51,730 [signal] INFO: 价格=74837.20 | RSI=36.46 | MACD_H=-21.29 | BOLL=[74791.23,75126.67] | 信号={'rsi': 1, 'macd': 0, 'bollinger': 1, 'ma_cross': 0} | 多票=2 空票=0
+2026-04-20 15:51:51,730 [signal] WARNING: >>> 触发 做多 信号! 来源: ['rsi', 'bollinger'] | 价格: 74837.20
+2026-04-20 15:51:51,730 [main] WARNING: >>> 信号触发[做多]，但ADB未连接，跳过下单
+2026-04-20 15:53:51,705 [signal] INFO: 价格=74765.86 | RSI=29.74 | MACD_H=-24.15 | BOLL=[74763.30,75087.08] | 信号={'rsi': 0, 'macd': 0, 'bollinger': 0, 'ma_cross': 0} | 多票=0 空票=0
+2026-04-20 17:14:41,779 [main] INFO: ==================================================
+2026-04-20 17:14:41,779 [main] INFO: BTC 自动交易系统启动
+2026-04-20 17:14:41,779 [main] INFO: ==================================================
+2026-04-20 17:14:43,995 [market_data] INFO: REST请求成功: https://api.binance.com
+2026-04-20 17:14:43,998 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 17:14:43,999 [main] INFO: 当前价格: 75029.54
+2026-04-20 17:14:43,999 [adb_clicker] ERROR: ADB路径不存在: C:\Program Files\MuMu\emulator\nemu\vmonitor\bin\adb_server.exe，请检查config.py中的ADB_PATH
+2026-04-20 17:14:44,000 [adb_clicker] ERROR: ADB连接失败: 
+2026-04-20 17:14:44,000 [main] WARNING: ADB连接失败，将以【仅监控模式】运行（只看信号不下单）
+2026-04-20 17:14:44,000 [main] INFO: 启动实时K线监听...
+2026-04-20 17:14:44,019 [market_data] INFO: WebSocket: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 17:14:44,802 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:14:44,804 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\63469\AppData\Roaming\Python\Python313\site-packages\websockets\asyncio\connection.py", line 1029, in connection_lost
+    self.recv_messages.close()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:14:51,143 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:14:51,672 [signal] INFO: 价格=75032.24 | RSI=63.73 | MACD_H=27.04 | BOLL=[74576.04,75110.08]

@@ -1,0 +1,2392 @@
+2026-04-20 17:16:07,044 [market_data] WARNING: REST请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 17:16:10,681 [main] INFO: 已手动停止监控
+2026-04-20 17:16:10,872 [market_data] WARNING: REST请求失败 https://api.binance.com (第2次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 17:16:11,966 [market_data] WARNING: REST请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&limit=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 17:16:15,504 [market_data] INFO: REST请求成功: https://api.binance.com
+2026-04-20 17:16:15,507 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 17:16:15,544 [market_data] INFO: WebSocket: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 17:16:15,809 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:16:15,810 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:16:16,278 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:16,472 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:16,588 [market_data] INFO: REST请求成功: https://api.binance.com
+2026-04-20 17:16:16,589 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 17:16:16,594 [market_data] INFO: WebSocket: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 17:16:17,285 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:17,474 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:17,776 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:16:18,288 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:18,476 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:19,303 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:19,490 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:20,317 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:20,503 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:21,319 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:21,506 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:22,333 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:22,430 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连
+2026-04-20 17:16:22,518 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:23,343 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:23,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:24,344 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:16:24,544 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:18,615 [market_data] INFO: REST请求成功: https://api.binance.com
+2026-04-20 17:17:18,616 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 17:17:18,630 [market_data] INFO: WebSocket: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 17:17:19,102 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:19,807 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:17:20,113 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:21,130 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:22,146 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:23,150 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:24,158 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:25,175 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:26,190 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:27,200 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:28,212 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:29,224 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:30,228 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:31,237 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:32,240 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:33,243 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:34,251 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:35,263 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:36,268 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:37,277 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:38,281 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:39,297 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:40,310 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:41,323 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:42,325 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:43,329 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:44,341 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:45,359 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:46,368 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:47,385 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:48,396 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:49,410 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:50,414 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:51,429 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:51,645 [signal] INFO: 价格=75043.85 | RSI=62.24 | MACD_H=16.90 | BOLL=[74614.87,75166.09]
+2026-04-20 17:17:52,445 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:53,456 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:54,470 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:55,482 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:56,493 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:57,505 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:58,507 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:17:59,513 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:00,524 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:01,541 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:02,551 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:03,565 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:04,578 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:05,587 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:06,601 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:07,613 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:08,627 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:09,491 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:18:09,642 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:10,659 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:11,671 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:12,681 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:13,696 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:14,710 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:15,724 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:16,734 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:17,659 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:18:17,660 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:18:17,750 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:18,764 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:19,767 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:20,779 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:21,794 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:22,798 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:23,426 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:18:23,428 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:18:23,810 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:24,812 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:25,827 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:26,840 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:27,852 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:28,864 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:29,856 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:18:29,856 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:18:29,875 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:30,878 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:31,881 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:32,894 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:33,908 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:34,920 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:35,936 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:36,950 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:37,964 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:38,965 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:39,050 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:18:39,980 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:40,993 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:42,007 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:43,022 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:44,033 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:44,976 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:18:45,038 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:46,050 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:47,051 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:48,064 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:49,075 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:50,078 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:51,093 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:52,095 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:53,110 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:53,458 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:18:54,123 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:55,136 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:56,151 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:57,154 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:58,169 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:18:59,174 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:00,186 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:01,194 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:02,205 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:03,219 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:04,232 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:05,234 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:06,245 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:07,257 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:08,262 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:09,274 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:10,290 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:11,300 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:12,312 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:13,315 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:14,331 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:15,344 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:16,356 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:17,369 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:18,383 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:19,395 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:20,408 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:21,418 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:22,432 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:23,447 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:24,460 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:25,469 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:26,479 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:27,490 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:28,500 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:29,512 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:30,524 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:31,536 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:32,552 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:33,567 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:34,577 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:35,580 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:36,595 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:37,609 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:38,611 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:39,623 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:40,639 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:41,654 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:42,658 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:43,671 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:44,684 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:45,699 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:46,715 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:47,733 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:48,743 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:49,748 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:50,762 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:51,632 [signal] INFO: 价格=75050.38 | RSI=51.48 | MACD_H=12.98 | BOLL=[74654.19,75198.06]
+2026-04-20 17:19:51,779 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:52,796 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:53,806 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:54,810 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:55,823 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:56,839 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:57,850 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:58,866 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:19:59,877 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:00,890 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:01,900 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:02,903 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:03,905 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:04,908 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:05,916 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:06,932 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:07,947 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:08,952 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:09,965 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:10,980 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:11,992 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:12,997 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:13,928 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:20:14,013 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:15,023 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:16,036 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:17,051 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:18,064 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:19,075 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:19,333 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:20:19,334 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:20:20,089 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:21,106 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:22,122 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:23,135 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:24,148 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:25,161 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:26,178 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:27,192 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:28,205 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:29,214 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:30,231 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:31,233 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:32,245 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:33,257 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:34,270 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:34,363 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:20:35,285 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:36,294 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:37,307 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:38,320 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:39,330 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:40,346 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:41,348 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:41,986 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:20:42,365 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:43,376 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:44,389 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:45,403 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:46,417 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:47,434 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:48,447 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:49,458 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:50,471 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:51,486 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:51,653 [signal] INFO: 价格=75077.98 | RSI=60.58 | MACD_H=10.59 | BOLL=[74673.57,75210.44]
+2026-04-20 17:20:52,500 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:53,514 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:54,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:55,542 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:56,555 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:57,569 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:58,573 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:20:59,580 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:00,583 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:01,598 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:02,615 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:03,628 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:04,643 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:05,649 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:06,660 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:07,673 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:08,684 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:09,699 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:10,704 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:11,716 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:12,719 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:13,730 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:14,743 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:15,759 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:16,761 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:17,777 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:18,792 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:19,807 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:20,823 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:21,836 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:22,851 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:23,855 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:24,867 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:25,870 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:26,881 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:27,893 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:28,907 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:29,916 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:30,932 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:31,949 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:32,963 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:33,973 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:34,983 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:35,989 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:37,002 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:38,015 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:39,023 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:40,036 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:41,045 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:42,054 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:43,059 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:44,074 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:45,084 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:46,095 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:47,110 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:48,126 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:49,140 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:50,151 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:51,168 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:51,652 [signal] INFO: 价格=75108.01 | RSI=69.34 | MACD_H=9.85 | BOLL=[74702.05,75219.88]
+2026-04-20 17:21:52,181 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:53,198 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:54,209 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:55,222 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:56,236 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:57,245 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:58,261 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:21:59,271 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:00,290 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:01,303 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:02,311 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:03,324 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:04,340 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:05,354 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:06,361 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:07,377 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:08,384 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:09,395 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:10,412 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:11,426 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:12,442 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:13,457 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:14,469 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:15,481 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:16,493 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:17,509 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:18,522 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:19,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:20,540 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:21,553 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:22,567 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:23,584 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:24,596 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:25,599 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:26,614 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:27,629 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:28,640 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:29,652 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:30,661 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:31,676 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:32,687 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:33,702 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:34,712 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:35,722 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:36,735 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:37,744 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:38,761 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:39,775 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:40,789 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:41,802 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:42,813 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:43,815 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:44,825 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:45,840 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:46,857 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:47,869 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:48,874 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:49,884 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:50,896 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:51,616 [signal] INFO: 价格=75032.01 | RSI=38.80 | MACD_H=3.40 | BOLL=[74737.14,75214.48]
+2026-04-20 17:22:51,908 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:52,920 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:53,935 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:54,948 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:55,961 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:56,975 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:57,989 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:22:59,000 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:00,004 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:01,007 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:02,021 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:03,035 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:04,046 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:05,061 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:06,076 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:07,090 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:08,104 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:09,117 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:10,119 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:11,131 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:12,144 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:13,153 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:14,161 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:15,172 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:16,185 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:17,198 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:18,212 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:19,226 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:20,236 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:21,249 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:22,257 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:22,491 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:23:23,271 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:24,286 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:25,296 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:26,306 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:27,317 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:28,327 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:29,100 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:23:29,341 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:30,353 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:31,363 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:32,375 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:33,387 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:34,403 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:35,415 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:36,429 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:37,438 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:38,451 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:39,460 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:40,477 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:41,490 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:42,499 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:43,504 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:44,518 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:45,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:46,541 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:47,552 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:48,565 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:49,576 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:50,585 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:51,597 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:51,628 [signal] INFO: 价格=75041.99 | RSI=43.38 | MACD_H=-0.82 | BOLL=[74781.17,75202.10]
+2026-04-20 17:23:52,605 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:53,619 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:54,627 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:55,640 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:56,653 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:57,668 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:58,682 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:23:59,691 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:00,701 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:01,708 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:02,714 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:03,721 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:04,735 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:05,740 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:06,748 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:07,762 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:08,772 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:09,779 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:10,793 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:11,803 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:12,819 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:13,825 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:14,838 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:15,853 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:16,862 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:17,874 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:18,877 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:19,889 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:20,900 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:21,912 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:22,924 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:23,939 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:24,952 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:25,966 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:26,981 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:27,994 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:29,004 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:30,011 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:31,028 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:32,037 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:33,053 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:34,066 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:35,077 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:36,090 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:37,101 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:38,108 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:39,118 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:40,132 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:41,142 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:42,151 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:43,158 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:44,165 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:45,172 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:46,182 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:47,190 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:48,202 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:49,210 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:50,224 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:51,235 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:52,247 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:52,281 [signal] INFO: 价格=75081.00 | RSI=59.84 | MACD_H=-1.57 | BOLL=[74834.69,75184.09]
+2026-04-20 17:24:53,112 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:24:53,261 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:54,277 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:55,290 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:56,304 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:57,313 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:58,326 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:24:59,339 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:00,349 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:01,360 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:02,372 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:03,381 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:03,383 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:25:03,386 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:25:04,393 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:05,411 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:06,421 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:07,434 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:08,448 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:09,215 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:25:09,217 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:25:09,465 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:10,478 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:11,493 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:12,503 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:13,515 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:14,517 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:14,931 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:25:15,532 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:16,546 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:17,560 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:18,569 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:19,585 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:20,593 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:21,607 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:22,610 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:23,613 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:24,628 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:25,639 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:26,641 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:27,649 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:28,653 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:29,668 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:30,682 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:31,699 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:32,703 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:33,706 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:34,716 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:35,377 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:25:35,723 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:36,732 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:37,734 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:38,750 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:39,759 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:40,774 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:41,455 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:25:41,456 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:25:41,777 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:42,783 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:43,786 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:44,795 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:45,798 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:46,799 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:47,755 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连
+2026-04-20 17:25:47,810 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:48,821 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:49,825 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:50,837 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:51,850 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:52,864 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:53,153 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:25:53,154 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:25:53,874 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:54,889 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:55,904 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:56,916 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:57,931 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:58,877 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:25:58,878 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:25:58,934 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:25:59,936 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:00,950 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:01,964 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:02,981 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:03,994 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:04,598 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:26:05,004 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:06,016 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:07,025 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:08,037 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:09,046 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:10,054 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:11,063 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:12,071 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:13,080 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:14,086 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:15,099 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:16,109 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:17,118 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:18,134 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:19,141 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:20,146 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:21,156 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:22,164 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:23,170 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:24,180 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:25,194 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:26,203 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:27,211 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:28,222 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:29,225 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:30,229 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:31,240 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:32,251 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:33,263 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:34,269 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:35,280 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:36,289 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:37,301 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:38,310 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:39,321 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:40,331 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:41,343 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:42,350 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:43,363 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:44,377 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:45,386 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:46,398 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:47,413 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:48,415 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:49,428 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:50,442 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:51,454 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:51,634 [signal] INFO: 价格=75072.00 | RSI=55.36 | MACD_H=-4.96 | BOLL=[74904.00,75151.43]
+2026-04-20 17:26:52,462 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:53,474 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:54,483 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:55,493 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:56,504 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:57,516 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:58,527 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:26:59,538 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:00,540 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:01,554 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:02,564 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:03,572 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:04,583 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:05,590 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:05,969 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:27:06,602 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:07,613 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:08,627 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:09,636 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:10,646 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:11,659 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:12,368 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:27:12,368 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:27:12,671 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:13,679 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:14,686 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:15,695 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:16,709 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:17,723 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:18,195 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:27:18,733 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:19,740 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:20,751 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:21,763 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:22,779 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:23,793 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:24,807 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:25,822 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:26,835 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:27,847 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:28,854 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:29,867 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:30,869 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:31,872 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:32,879 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:33,891 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:34,903 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:35,916 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:36,927 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:37,941 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:38,958 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:39,969 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:40,980 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:41,984 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:42,996 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:44,005 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:45,020 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:46,029 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:47,037 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:48,052 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:49,064 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:50,075 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:51,085 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:51,651 [signal] INFO: 价格=75029.11 | RSI=33.42 | MACD_H=-8.78 | BOLL=[74905.76,75152.21]
+2026-04-20 17:27:52,096 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:53,110 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:54,122 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:55,136 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:56,145 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:57,159 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:58,171 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:27:59,183 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:00,200 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:01,210 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:02,223 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:03,237 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:04,252 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:05,261 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:06,282 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:07,289 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:08,300 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:09,307 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:10,317 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:11,320 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:12,334 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:13,352 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:14,361 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:15,372 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:16,386 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:17,397 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:18,410 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:19,424 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:20,436 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:21,450 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:22,460 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:23,473 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:24,488 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:25,502 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:26,517 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:27,520 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:28,537 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:29,547 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:30,556 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:31,564 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:32,566 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:33,568 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:34,570 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:35,573 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:36,587 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:37,601 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:38,612 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:39,627 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:40,630 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:41,632 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:42,639 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:43,644 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:44,653 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:45,656 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:46,670 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:47,685 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:48,695 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:49,697 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:50,701 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:51,632 [signal] INFO: 价格=75005.99 | RSI=25.72 | MACD_H=-12.79 | BOLL=[74919.11,75147.10]
+2026-04-20 17:28:51,712 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:52,728 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:53,738 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:54,754 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:55,770 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:56,783 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:57,795 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:58,811 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:28:59,812 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:00,817 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:01,831 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:02,846 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:03,851 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:04,864 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:05,875 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:06,887 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:07,900 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:08,915 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:09,929 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:10,945 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:11,951 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:12,965 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:13,975 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:14,978 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:15,993 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:16,060 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:29:17,000 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:18,007 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:19,021 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:20,035 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:21,039 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:22,041 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:23,052 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:24,065 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:25,080 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:26,096 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:27,108 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:28,124 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:29,137 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:30,150 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:31,083 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:29:31,162 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:32,177 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:33,193 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:34,201 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:35,214 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:36,224 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:37,235 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:37,333 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:29:38,251 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:39,266 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:40,279 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:41,282 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:42,295 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:43,304 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:44,315 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:45,331 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:46,343 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:47,346 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:48,350 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:49,360 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:50,363 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:51,369 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:51,850 [signal] INFO: 价格=75027.84 | RSI=43.07 | MACD_H=-13.79 | BOLL=[74929.49,75144.51]
+2026-04-20 17:29:52,374 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:53,378 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:54,391 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:55,408 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:56,420 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:57,433 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:58,443 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:29:59,459 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:00,469 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:01,478 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:02,492 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:03,501 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:04,513 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:05,525 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:06,541 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:07,559 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:08,572 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:09,589 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:10,601 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:11,618 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:12,632 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:13,645 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:14,659 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:15,677 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:16,689 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:17,703 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:18,718 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:19,726 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:20,742 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:21,757 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:22,771 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:23,783 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:24,796 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:25,813 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:26,829 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:27,842 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:28,853 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:29,864 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:30,877 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:31,890 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:32,901 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:33,914 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:34,921 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:35,925 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:36,938 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:37,950 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:38,095 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:30:38,966 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:39,978 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:40,991 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:42,008 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:43,021 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:43,782 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:30:44,039 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:45,050 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:46,062 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:47,080 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:48,098 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:49,113 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:50,128 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:51,140 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:51,639 [signal] INFO: 价格=75012.79 | RSI=35.15 | MACD_H=-15.18 | BOLL=[74966.17,75121.87]
+2026-04-20 17:30:52,152 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:53,167 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:54,177 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:55,181 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:56,195 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:57,206 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:58,210 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:30:59,228 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:00,239 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:01,251 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:02,265 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:03,278 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:04,296 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:05,308 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:06,315 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:07,328 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:08,340 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:09,356 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:10,372 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:11,388 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:12,399 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:13,405 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:14,409 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:15,422 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:16,436 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:17,449 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:18,464 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:19,473 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:20,485 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:21,497 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:22,512 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:23,531 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:24,535 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:25,544 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:26,557 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:27,570 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:28,582 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:29,596 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:30,608 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:31,625 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:32,633 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:33,644 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:34,659 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:35,675 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:36,687 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:37,699 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:38,710 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:39,723 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:40,737 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:41,740 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:42,753 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:43,766 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:44,779 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:45,794 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:46,809 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:47,824 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:48,836 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:49,850 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:50,854 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:51,628 [signal] INFO: 价格=74998.00 | RSI=28.06 | MACD_H=-16.69 | BOLL=[74987.20,75108.03]
+2026-04-20 17:31:51,866 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:52,882 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:53,895 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:54,911 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:55,923 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:56,934 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:57,947 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:58,951 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:31:59,962 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:00,974 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:01,979 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:02,993 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:04,004 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:05,020 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:06,034 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:07,041 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:08,053 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:09,066 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:10,077 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:11,081 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:12,094 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:13,107 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:14,122 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:15,136 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:16,151 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:17,152 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:18,156 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:19,170 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:20,172 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:21,186 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:22,201 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:23,218 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:24,231 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:25,247 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:26,263 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:27,264 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:28,275 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:29,286 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:30,288 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:31,296 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:32,299 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:33,314 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:34,323 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:35,330 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:36,334 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:37,348 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:38,361 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:39,377 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:40,390 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:41,405 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:42,420 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:43,432 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:44,446 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:45,461 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:46,473 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:47,481 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:48,495 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:49,507 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:50,523 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:51,525 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:51,623 [signal] INFO: 价格=75021.58 | RSI=50.40 | MACD_H=-15.72 | BOLL=[74985.95,75108.22]
+2026-04-20 17:32:52,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:53,543 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:54,556 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:55,570 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:56,397 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:32:56,583 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:57,596 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:58,604 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:32:59,609 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:00,621 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:01,631 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:02,646 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:03,649 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:04,665 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:05,678 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:06,689 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:07,705 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:08,718 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:09,728 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:10,743 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:11,401 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:33:11,747 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:12,760 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:13,772 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:14,788 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:15,792 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:16,802 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:17,109 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:33:17,816 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:18,826 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:19,838 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:20,848 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:21,862 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:22,878 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:23,888 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:24,905 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:25,915 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:26,925 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:27,940 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:28,955 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:29,967 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:30,981 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:31,995 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:32,997 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:34,013 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:35,021 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:36,032 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:37,047 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:38,063 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:39,076 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:40,088 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:41,104 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:42,117 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:43,126 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:44,141 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:45,147 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:46,158 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:47,160 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:48,174 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:49,185 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:50,196 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:51,205 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:51,640 [signal] INFO: 价格=75014.70 | RSI=44.73 | MACD_H=-15.14 | BOLL=[74982.59,75106.05]
+2026-04-20 17:33:52,213 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:53,222 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:54,228 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:55,238 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:56,245 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:57,255 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:58,262 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:33:59,273 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:00,285 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:01,300 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:02,312 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:03,324 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:04,335 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:05,343 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:06,358 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:07,365 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:08,375 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:09,383 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:10,392 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:11,398 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:12,406 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:13,419 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:14,433 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:15,447 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:16,459 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:17,473 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:18,483 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:19,495 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:20,505 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:21,516 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:22,523 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:23,534 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:24,543 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:25,552 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:26,563 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:27,576 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:28,580 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:29,588 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:30,595 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:31,601 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:32,610 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:33,619 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:34,628 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:35,640 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:36,648 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:37,661 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:38,670 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:39,682 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:40,691 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:41,701 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:42,711 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:43,725 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:44,743 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:45,754 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:46,765 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:47,779 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:48,790 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:49,803 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:50,814 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:51,629 [signal] INFO: 价格=74987.67 | RSI=27.62 | MACD_H=-16.09 | BOLL=[74975.73,75108.45]
+2026-04-20 17:34:51,829 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:52,841 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:53,848 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:54,850 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:55,859 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:56,871 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:57,879 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:58,894 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:34:59,895 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:00,903 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:01,918 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:02,922 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:03,924 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:04,939 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:05,952 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:06,966 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:07,977 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:08,994 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:09,995 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:11,003 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:12,013 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:13,027 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:14,042 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:15,054 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:16,065 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:17,074 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:18,086 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:19,100 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:20,113 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:21,128 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:22,139 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:23,150 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:24,166 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:25,176 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:26,178 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:27,191 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:28,206 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:29,207 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:30,220 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:31,232 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:32,243 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:33,254 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:34,267 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:35,281 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:36,290 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:37,301 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:38,316 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:39,327 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:40,341 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:41,351 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:42,362 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:43,373 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:44,383 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:45,394 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:46,405 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:47,417 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:48,433 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:49,441 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:50,453 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:51,461 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:51,604 [signal] INFO: 价格=75006.10 | RSI=46.98 | MACD_H=-15.02 | BOLL=[74971.84,75107.94]
+2026-04-20 17:35:52,474 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:53,489 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:54,501 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:55,515 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:56,521 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:57,535 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:58,546 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:35:59,558 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:00,573 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:01,585 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:02,587 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:03,602 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:04,611 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:05,624 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:06,638 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:07,654 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:08,659 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:09,673 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:10,684 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:11,700 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:12,704 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:13,721 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:14,733 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:15,745 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:16,753 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:17,767 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:18,780 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:19,790 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:20,805 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:21,807 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:22,823 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:23,832 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:24,846 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:25,857 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:26,870 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:27,885 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:28,901 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:29,911 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:30,922 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:31,938 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:32,950 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:33,967 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:34,969 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:35,981 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:36,993 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:38,003 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:39,013 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:40,025 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:41,037 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:42,049 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:43,060 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:44,072 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:45,085 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:46,099 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:47,109 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:48,119 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:49,128 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:50,140 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:51,155 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:51,820 [signal] INFO: 价格=75052.00 | RSI=72.56 | MACD_H=-10.94 | BOLL=[74974.12,75109.06]
+2026-04-20 17:36:52,171 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:53,182 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:54,195 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:55,208 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:56,213 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:57,229 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:58,242 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:36:59,249 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:00,252 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:01,259 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:02,271 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:03,285 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:04,299 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:05,314 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:06,329 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:07,344 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:08,358 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:09,370 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:10,382 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:11,395 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:12,407 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:13,423 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:14,435 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:15,438 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:16,453 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:17,466 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:18,478 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:19,491 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:20,494 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:21,508 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:22,522 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:23,535 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:23,939 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:37:24,547 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:25,549 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:26,563 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:27,577 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:28,589 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:29,600 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:30,612 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:31,627 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:32,640 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:33,655 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:34,671 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:35,684 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:36,700 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:37,712 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:38,721 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:38,952 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:37:39,729 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:40,730 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:41,745 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:42,756 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:43,764 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:44,776 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:45,789 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:46,807 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:47,822 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:48,829 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:49,845 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:50,860 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:51,868 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:52,880 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:53,894 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:53,970 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:37:54,904 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:55,912 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:56,927 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:57,934 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:58,950 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:37:59,671 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:37:59,957 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:00,968 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:01,983 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:02,994 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:04,005 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:05,017 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:06,033 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:07,043 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:08,059 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:09,072 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:10,085 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:11,096 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:12,109 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:13,119 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:14,130 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:15,134 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:16,144 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:17,158 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:18,167 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:19,180 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:20,190 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:21,193 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:22,204 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:23,214 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:24,226 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:25,229 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:26,244 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:27,258 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:28,271 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:29,279 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:30,290 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:31,300 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:32,313 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:33,328 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:34,340 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:35,355 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:36,367 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:37,379 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:38,391 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:39,405 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:40,416 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:41,428 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:42,443 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:43,453 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:44,461 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:45,471 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:46,488 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:47,504 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:48,515 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:49,523 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:50,539 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:51,552 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:51,592 [signal] INFO: 价格=75145.14 | RSI=90.40 | MACD_H=0.16 | BOLL=[74967.58,75121.32]
+2026-04-20 17:38:52,562 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:53,576 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:54,589 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:55,591 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:56,606 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:57,615 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:58,626 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:38:59,635 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:00,647 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:01,653 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:02,657 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:03,671 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:04,673 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:05,684 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:06,696 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:07,707 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:08,721 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:09,730 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:10,735 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:11,737 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:12,739 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:13,750 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:14,766 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:15,782 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:16,796 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:17,808 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:18,823 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:19,836 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:20,839 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:21,851 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:22,864 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:23,880 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:24,884 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:25,901 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:26,916 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:27,920 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:28,922 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:29,927 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:30,942 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:31,957 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:32,959 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:33,964 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:34,970 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:35,976 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:36,981 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:37,996 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:39,001 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:40,016 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:41,019 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:42,024 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:43,035 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:44,036 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:45,039 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:46,055 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:47,061 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:48,066 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:49,070 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:50,075 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:51,078 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:51,632 [signal] INFO: 价格=75134.12 | RSI=81.35 | MACD_H=3.94 | BOLL=[74962.38,75134.89]
+2026-04-20 17:39:52,082 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:53,088 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:54,092 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:55,096 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:56,101 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:57,105 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:58,106 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:39:59,110 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:00,117 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:01,123 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:02,137 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:03,141 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:04,147 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:05,150 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:06,163 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:07,175 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:08,189 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:09,200 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:10,214 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:11,229 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:12,233 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:13,245 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:14,246 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:15,257 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:16,270 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:17,280 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:18,288 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:19,303 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:20,315 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:21,330 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:22,342 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:23,356 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:24,368 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:25,384 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:26,398 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:27,415 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:28,428 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:29,435 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:30,442 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:31,455 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:32,466 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:33,480 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:34,492 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:35,495 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:36,506 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:37,521 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:38,523 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:39,537 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:40,547 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:41,558 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:42,571 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:43,585 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:44,591 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:45,601 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:46,613 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:47,622 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:48,635 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:49,650 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:50,654 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:51,598 [signal] INFO: 价格=75141.10 | RSI=82.87 | MACD_H=6.26 | BOLL=[74957.25,75146.33]
+2026-04-20 17:40:51,664 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:52,675 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:53,683 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:54,690 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:55,704 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:56,717 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:57,733 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:58,742 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:40:59,754 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:00,756 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:01,769 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:02,783 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:03,799 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:04,815 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:05,823 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:06,833 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:07,844 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:08,858 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:09,869 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:10,884 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:11,898 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:12,909 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:13,917 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:14,928 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:15,941 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:16,956 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:17,966 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:18,981 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:19,995 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:21,007 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:22,020 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:23,029 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:24,041 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:25,056 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:26,072 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:27,087 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:28,098 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:29,109 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:30,110 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:31,120 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:32,127 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:33,136 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:34,150 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:35,161 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:36,164 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:37,177 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:38,191 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:39,203 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:40,215 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:41,229 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:42,245 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:43,258 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:44,270 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:45,283 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:46,296 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:47,311 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:48,321 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:49,336 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:50,347 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:51,357 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:51,603 [signal] INFO: 价格=75179.79 | RSI=89.51 | MACD_H=9.57 | BOLL=[74948.00,75162.76]
+2026-04-20 17:41:52,368 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:53,382 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:54,399 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:55,412 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:56,419 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:57,427 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:58,444 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:41:59,457 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:00,470 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:01,484 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:02,491 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:03,502 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:04,504 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:05,520 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:06,529 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:07,544 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:08,551 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:09,558 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:10,568 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:11,579 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:12,588 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:13,597 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:14,599 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:15,603 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:16,618 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:17,633 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:18,645 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:19,654 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:20,669 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:21,684 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:22,698 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:23,709 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:24,720 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:25,732 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:26,744 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:27,760 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:28,773 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:29,777 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:30,792 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:31,797 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:32,811 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:33,825 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:34,839 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:35,853 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:36,862 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:37,878 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:38,891 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:39,905 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:40,916 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:41,927 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:42,942 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:43,949 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:44,959 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:45,971 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:46,986 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:47,988 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:49,001 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:50,013 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:51,023 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:51,635 [signal] INFO: 价格=75186.66 | RSI=90.43 | MACD_H=11.26 | BOLL=[74942.16,75184.06]
+2026-04-20 17:42:52,026 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:53,041 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:54,051 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:55,053 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:56,065 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:57,079 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:58,089 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:42:59,103 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:00,112 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:01,122 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:02,135 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:03,149 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:04,158 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:05,171 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:06,182 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:07,197 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:08,210 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:09,227 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:10,237 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:11,250 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:12,265 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:13,274 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:14,289 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:15,301 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:16,312 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:17,326 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:18,335 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:19,350 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:20,358 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:21,369 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:22,381 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:23,396 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:24,408 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:25,423 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:26,435 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:27,447 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:28,457 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:29,470 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:30,482 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:31,498 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:32,513 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:33,525 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:34,540 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:35,553 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:36,564 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:37,577 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:38,587 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:39,599 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:40,609 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:41,611 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:42,622 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:43,624 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:44,634 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:45,645 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:46,658 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:47,666 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:48,679 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:49,691 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:50,708 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:51,606 [signal] INFO: 价格=75179.96 | RSI=80.74 | MACD_H=10.96 | BOLL=[74939.32,75200.70]
+2026-04-20 17:43:51,723 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:52,738 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:53,751 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:54,765 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:55,781 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:56,791 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:57,804 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:58,819 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:43:59,836 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:00,850 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:01,858 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:02,860 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:03,875 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:04,891 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:05,900 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:06,909 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:07,920 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:08,932 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:09,947 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:10,963 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:11,976 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:12,990 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:14,004 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:15,017 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:16,034 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:17,044 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:18,059 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:19,073 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:20,085 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:21,101 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:22,103 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:23,118 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:24,128 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:25,142 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:26,152 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:27,154 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:28,167 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:29,175 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:30,186 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:31,200 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:32,210 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:33,222 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:34,231 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:35,239 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:36,248 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:37,263 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:38,276 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:39,286 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:40,295 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:41,309 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:42,324 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:43,337 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:44,339 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:45,350 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:46,363 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:47,376 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:48,391 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:49,407 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:50,418 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:51,433 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:51,644 [signal] INFO: 价格=75159.63 | RSI=55.49 | MACD_H=8.53 | BOLL=[74937.56,75210.33]
+2026-04-20 17:44:52,443 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:53,446 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:54,461 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:55,469 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:56,486 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:57,499 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:58,512 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:44:59,526 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:00,540 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:01,555 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:02,558 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:03,563 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:04,577 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:05,584 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:06,585 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:07,591 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:08,605 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:09,620 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:10,636 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:11,649 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:12,652 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:13,666 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:14,667 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:15,680 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:16,681 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:17,694 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:18,700 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:19,709 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:20,713 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:21,728 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:22,734 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:23,739 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:24,743 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:25,758 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:26,764 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:27,765 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:28,780 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:29,794 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:30,811 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:31,822 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:32,830 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:33,844 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:34,847 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:35,859 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:36,861 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:37,878 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:38,888 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:39,898 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:40,900 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:41,912 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:42,926 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:43,933 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:44,943 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:45,955 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:46,961 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:47,974 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:48,989 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:50,003 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:51,019 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:51,596 [signal] INFO: 价格=75161.93 | RSI=57.59 | MACD_H=6.32 | BOLL=[74937.42,75220.42]
+2026-04-20 17:45:52,034 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:53,043 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:54,056 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:55,070 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:56,082 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:57,093 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:58,107 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:45:59,111 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:00,120 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:01,135 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:02,147 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:03,158 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:04,168 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:05,182 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:06,192 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:07,204 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:08,212 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:09,222 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:10,233 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:11,243 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:12,258 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:13,265 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:14,265 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:15,274 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:16,288 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:17,299 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:18,314 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:19,319 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:20,320 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:21,322 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:22,333 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:23,334 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:24,340 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:25,357 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:26,366 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:27,380 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:28,392 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:29,401 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:30,414 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:31,423 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:32,436 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:33,450 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:34,463 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:35,479 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:36,480 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:37,482 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:38,486 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:39,499 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:40,515 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:41,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:42,547 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:43,563 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:44,571 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:45,579 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:46,583 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:47,595 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:48,604 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:49,619 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:50,626 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:51,620 [signal] INFO: 价格=75174.87 | RSI=69.09 | MACD_H=5.03 | BOLL=[74936.59,75231.54]
+2026-04-20 17:46:51,629 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:52,640 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:53,644 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:54,657 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:55,671 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:56,685 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:57,698 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:58,708 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:46:59,719 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:00,735 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:01,744 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:02,757 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:03,766 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:04,769 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:05,773 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:06,787 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:07,790 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:08,800 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:09,808 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:10,821 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:11,836 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:12,849 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:13,851 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:14,867 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:15,869 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:16,883 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:17,887 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:18,901 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:19,909 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:20,914 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:21,924 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:22,929 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:23,943 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:24,953 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:25,956 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:26,960 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:27,972 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:28,977 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:29,983 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:30,988 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:32,000 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:33,005 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:34,007 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:35,022 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:36,030 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:37,037 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:38,038 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:39,053 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:40,063 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:41,066 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:42,080 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:43,091 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:44,098 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:45,105 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:46,112 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:47,127 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:48,140 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:49,154 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:50,170 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:51,180 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:51,594 [signal] INFO: 价格=75225.80 | RSI=87.60 | MACD_H=6.80 | BOLL=[74936.50,75251.30]
+2026-04-20 17:47:52,194 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:53,206 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:54,218 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:55,233 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:56,243 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:57,256 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:58,268 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:47:59,272 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:00,282 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:01,296 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:02,307 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:03,318 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:04,332 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:05,343 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:06,357 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:07,372 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:08,375 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:09,387 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:10,401 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:11,417 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:12,430 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:13,447 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:14,459 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:15,462 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:16,474 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:17,492 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:18,504 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:19,506 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:20,514 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:21,530 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:22,538 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:23,541 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:24,550 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:25,561 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:26,574 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:27,587 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:28,597 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:29,607 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:30,619 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:31,633 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:32,648 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:32,855 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:48:33,661 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:34,675 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:35,689 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:36,703 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:37,716 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:38,730 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:39,732 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:40,749 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:41,761 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:42,773 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:43,778 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:44,789 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:45,801 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:46,810 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:47,825 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:47,869 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:48:48,840 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:49,854 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:50,866 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:51,882 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:52,906 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:53,920 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:54,932 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:55,945 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:56,954 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:57,966 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:58,975 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:48:59,987 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:01,001 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:02,012 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:02,885 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:49:03,027 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:04,037 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:05,052 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:06,066 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:07,083 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:08,093 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:08,580 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:49:09,103 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:10,113 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:11,119 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:12,134 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:13,150 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:14,163 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:15,165 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:16,168 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:17,183 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:18,189 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:19,207 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:20,215 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:21,228 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:22,236 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:23,246 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:24,257 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:25,268 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:26,271 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:27,281 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:28,291 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:29,307 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:30,323 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:31,336 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:32,351 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:33,129 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:49:33,359 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:34,372 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:35,388 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:36,391 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:37,396 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:38,413 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:39,418 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:39,563 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 17:49:39,563 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 17:49:40,431 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:41,445 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:42,451 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:43,458 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:44,463 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:45,250 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:49:45,475 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:46,487 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:47,503 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:48,516 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:49,528 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:50,541 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:51,543 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:51,603 [signal] INFO: 价格=75095.60 | RSI=22.38 | MACD_H=-2.29 | BOLL=[74951.34,75263.91]
+2026-04-20 17:49:52,551 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:53,565 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:54,575 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:55,583 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:56,594 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:57,608 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:58,616 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:49:59,626 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:00,637 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:01,647 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:02,659 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:03,669 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:04,681 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:05,686 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:06,698 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:07,707 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:08,719 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:09,730 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:10,742 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:11,748 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:12,752 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:13,767 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:14,780 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:15,788 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:16,801 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:17,811 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:18,821 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:19,834 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:20,849 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:21,853 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:22,861 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:23,876 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:24,892 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:25,895 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:26,899 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:50:27,912 [gui] ERROR: 界面刷新异常: name 'RSI_OVERSOLD' is not defined
+2026-04-20 17:51:18,014 [market_data] WARNING: REST请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&limit=200 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-04-20 17:51:23,606 [market_data] INFO: REST请求成功: https://api.binance.com
+2026-04-20 17:51:23,607 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 17:51:23,623 [market_data] INFO: WebSocket: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 17:51:24,021 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:25,036 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:26,051 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:27,064 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:28,076 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:29,080 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:30,083 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:31,098 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:32,112 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:33,125 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:33,653 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:51:34,138 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:35,152 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:36,163 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:37,172 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:38,176 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:39,178 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:39,333 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:51:40,187 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:41,188 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:42,194 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:43,210 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:44,216 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:45,218 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:46,221 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:47,230 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:48,234 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:49,236 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:50,273 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:51,279 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:51,582 [signal] INFO: 价格=75083.59 | RSI=21.79 | MACD_H=-13.27 | BOLL=[74980.93,75250.19]
+2026-04-20 17:51:52,290 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:53,302 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:54,317 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:55,333 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:56,350 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:57,355 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:58,363 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:51:59,378 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:00,379 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:01,391 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:02,406 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:03,421 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:04,433 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:05,446 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:06,449 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:07,461 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:08,471 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:09,487 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:10,494 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:11,499 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:12,516 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:13,531 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:14,542 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:15,551 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:16,570 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:17,583 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:18,593 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:19,597 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:20,605 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:21,614 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:22,622 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:23,634 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:24,644 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:25,659 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:26,671 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:27,688 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:28,696 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:29,703 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:30,713 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:31,725 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:32,738 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:33,752 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:34,763 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:35,776 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:36,790 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:37,801 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:38,812 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:39,829 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:40,841 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:41,855 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:42,871 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:43,882 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:44,890 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:45,905 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:46,914 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:47,927 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:48,934 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:49,950 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:50,962 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:51,625 [signal] INFO: 价格=75027.42 | RSI=11.52 | MACD_H=-18.60 | BOLL=[74982.01,75249.69]
+2026-04-20 17:52:51,974 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:52,988 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:53,995 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:55,012 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:56,026 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:57,041 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:58,050 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:52:59,059 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:00,073 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:01,081 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:02,092 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:03,100 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:04,110 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:05,117 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:06,120 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:07,128 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:08,140 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:09,153 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:10,164 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:11,180 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:12,194 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:13,206 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:14,220 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:15,239 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:16,247 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:17,258 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:17,886 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:53:18,271 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:19,284 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:20,296 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:21,312 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:22,324 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:23,340 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:24,354 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:25,365 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:26,376 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:27,379 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:28,392 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:29,408 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:30,419 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:31,433 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:32,446 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:32,912 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:53:33,459 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:34,471 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:35,483 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:36,496 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:37,503 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:38,506 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:39,522 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:40,529 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:41,537 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:42,547 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:43,554 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:44,558 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:45,566 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:46,581 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:47,588 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:47,934 [market_data] WARNING: WebSocket 断开: timed out during opening handshake，5秒后重连
+2026-04-20 17:53:48,590 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:49,606 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:50,621 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:51,623 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:52,626 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:53,630 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:53,651 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:53:54,640 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:55,642 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:56,659 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:57,677 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:58,690 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:53:59,697 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:00,711 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:01,719 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:02,733 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:03,745 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:04,757 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:05,772 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:06,785 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:07,798 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:08,809 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:09,824 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:10,833 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:11,840 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:12,855 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:13,866 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:14,882 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:15,897 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:16,908 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:17,920 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:18,932 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:19,949 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:20,962 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:21,980 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:22,989 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:23,993 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:25,006 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:26,019 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:27,026 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:28,031 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:29,044 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:30,051 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:31,064 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:32,076 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:54:33,090 [gui] ERROR: 界面刷新异常: unknown option "-fg"
+2026-04-20 17:57:00,990 [market_data] WARNING: REST请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Read timed out. (read timeout=15)
+2026-04-20 17:57:03,753 [market_data] INFO: REST请求成功: https://api.binance.com
+2026-04-20 17:57:03,754 [market_data] INFO: 历史K线加载完成，共 200 条
+2026-04-20 17:57:03,774 [market_data] INFO: WebSocket: wss://stream.binance.com:9443/ws/btcusdt@kline_1m
+2026-04-20 17:57:04,539 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:57:44,982 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:57:51,892 [market_data] WARNING: WebSocket 断开: did not receive a valid HTTP response，5秒后重连
+2026-04-20 17:57:58,092 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:58:11,535 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 17:58:18,333 [market_data] INFO: WebSocket 已连接
+2026-04-20 17:58:51,585 [signal] INFO: 价格=75038.24 | RSI=32.69 | MACD_H=-13.83 | BOLL=[74997.73,75235.29]
+2026-04-20 17:59:51,612 [signal] INFO: 价格=75062.77 | RSI=51.00 | MACD_H=-11.75 | BOLL=[74992.22,75233.66]
+2026-04-20 17:59:58,788 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 18:00:04,494 [market_data] INFO: WebSocket 已连接
+2026-04-20 18:00:44,951 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 18:00:50,841 [market_data] WARNING: WebSocket 断开: ，5秒后重连
+2026-04-20 18:00:50,843 [asyncio] ERROR: Exception in callback Connection.connection_lost()
+handle: <Handle Connection.connection_lost()>
+Traceback (most recent call last):
+  File "asyncio\events.py", line 89, in _run
+  File "websockets\asyncio\connection.py", line 1029, in connection_lost
+AttributeError: 'ClientConnection' object has no attribute 'recv_messages'
+2026-04-20 18:00:56,556 [market_data] INFO: WebSocket 已连接
+2026-04-20 18:01:51,580 [signal] INFO: 价格=75105.65 | RSI=72.81 | MACD_H=-4.77 | BOLL=[74990.04,75222.68]
+2026-04-20 18:02:51,577 [signal] INFO: 价格=75199.98 | RSI=89.51 | MACD_H=3.84 | BOLL=[74988.74,75225.31]
+2026-04-20 18:03:51,584 [signal] INFO: 价格=75197.07 | RSI=87.20 | MACD_H=8.81 | BOLL=[74987.27,75228.49]
+2026-04-20 18:04:51,576 [signal] INFO: 价格=75199.97 | RSI=87.65 | MACD_H=11.57 | BOLL=[74984.64,75235.16]
+2026-04-20 18:05:16,803 [market_data] WARNING: WebSocket 断开: no close frame received or sent，5秒后重连
+2026-04-20 18:05:19,800 [backtest] INFO: 请求成功: https://api.binance.com
+2026-04-20 18:05:20,080 [backtest] WARNING: 请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774082400000&endTime=1776614400000&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 18:05:22,308 [backtest] WARNING: 请求失败 https://api.binance.com (第2次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774082400000&endTime=1776614400000&limit=1000 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-04-20 18:05:23,769 [market_data] INFO: WebSocket 已连接
+2026-04-20 18:05:25,031 [backtest] INFO: 请求成功: https://api.binance.com
+2026-04-20 18:05:25,724 [backtest] INFO: 请求成功: https://api.binance.com
+2026-04-20 18:05:26,511 [backtest] WARNING: 请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774202400000&endTime=1776614400000&limit=1000 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-04-20 18:05:28,225 [backtest] WARNING: 请求失败 https://api.binance.com (第2次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774202400000&endTime=1776614400000&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 18:05:30,933 [backtest] INFO: 请求成功: https://api.binance.com
+2026-04-20 18:05:31,192 [backtest] WARNING: 请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774262400000&endTime=1776614400000&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 18:05:33,228 [backtest] INFO: 请求成功: https://api.binance.com
+2026-04-20 18:05:33,505 [backtest] WARNING: 请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774322400000&endTime=1776614400000&limit=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-04-20 18:05:35,304 [backtest] INFO: 请求成功: https://api.binance.com
+2026-04-20 18:05:36,431 [backtest] WARNING: 请求失败 https://api.binance.com (第1次): HTTPSConnectionPool(host='api.binance.com', port=443): Max retries exceeded with url: /api/v3/klines?symbol=BTCUSDT&interval=1m&startTime=1774382400000&endTime=1776614400000&limit=1000 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2026-04-20 18:05:38,451 [backtest] INFO: 请求成功: https://api.binance.com
